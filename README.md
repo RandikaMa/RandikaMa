@@ -1,17 +1,18 @@
-🚀 Full Stack Developer with a Laravel ❤️ | 🌐 Web Architect | 💻 Code Wizard
+# Randika Wimalawardhana
 
-🔨 Building web applications from the ground up, front-end to back-end, with Laravel at the heart of it all.
+Senior software engineer. I build and maintain business applications, mostly in Laravel — SaaS platforms, payment and financial workflows, helpdesk systems, inventory, sales and workforce management.
 
-⚙️ Tech Stack: { PHP, Laravel, Vue.js, React, Node.js, SQL, and more }.
+Five years in, almost all of it at Cyber Concepts, where I currently lead development across 10+ production applications. Most of my week is schema design, third-party integrations (payment gateways, biometric devices, financial services), and keeping systems running when something breaks at an inconvenient time.
 
-🛠️ Crafting elegant solutions with Laravel's magic and a touch of creativity.
+**Backend:** PHP, Laravel, Node.js
+**Frontend:** Vue, React, Svelte
+**Data:** MySQL, PostgreSQL — query tuning is a big part of the job
+**Infra:** AWS, Docker, GitLab CI, Heroku
 
-💡 Solving real-world problems through code, one stack at a time.
+I use Copilot and DeepSeek for boilerplate and test scaffolding; architecture and production logic stay with me.
 
-💬 Let's chat about Laravel's ecosystem, RESTful APIs, and full stack architecture.
+📧 wimalawardanar@gmail.com
+🐦 [@RmRandika](https://twitter.com/RmRandika)
+💼 [LinkedIn](https://www.linkedin.com/in/randikawimalawardhana/)
 
-📫 Reach me at:
-   - 📧 Email: wimalawardanar@gmail.com
-   - 🐦 Twitter: @RmRandika
-
-🌟 Laravel artisan by day, coding sorcerer by night. 🌙
+Open to senior backend/full-stack roles and freelance work.
