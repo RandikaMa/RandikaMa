@@ -8,6 +8,7 @@ Five years in, almost all of it at Cyber Concepts, where I currently lead develo
 **Frontend:** Vue, React, Svelte
 **Data:** MySQL, PostgreSQL — query tuning is a big part of the job
 **Infra:** AWS, Docker, GitLab CI, Heroku
+**Packages:** [laravel-production-audit](https://packagist.org/packages/randikama/laravel-audit) — catch production mistakes before deploy
 
 I use Copilot and DeepSeek for boilerplate and test scaffolding; architecture and production logic stay with me.
 
